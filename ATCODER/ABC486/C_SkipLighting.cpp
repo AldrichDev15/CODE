@@ -1,6 +1,6 @@
 // PROBLEM: https://atcoder.jp/contests/abc486/tasks/abc486_c
 //
-//
+// DOC: 
 #include <bits/stdc++.h>
 
 int main() {
